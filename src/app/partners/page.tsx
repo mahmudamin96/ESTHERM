@@ -24,7 +24,7 @@ const funds: [string, number, string][] = [["Manufacturing Scale-up", 40, "Produ
 export default function Partners() {
   return (
     <>
-      <Hero wide img="/img/hero-partners.webp" title={"PARTNERS &\nINVESTORS"} sub="ATSP collaborates with strategic partners and investors through technology partnerships to commercialize advanced polymer solutions. We engage through structured partnerships for development, manufacturing, and distribution — while building a materials company with sustainable competitive advantages through IP, customer validation, and application expertise." />
+      <Hero wide video="partners" title={"PARTNERS &\nINVESTORS"} sub="ATSP collaborates with strategic partners and investors through technology partnerships to commercialize advanced polymer solutions. We engage through structured partnerships for development, manufacturing, and distribution — while building a materials company with sustainable competitive advantages through IP, customer validation, and application expertise." />
       <NumList title={"Partnership\nOpportunities"} pattern="pattern-partners-a" sub="We work with industry partners to bring vitrimer technology to market through strategic partnership opportunities in co-development, manufacturing, distribution, and research collaborations."
         rows={opp.map(([t, d]) => <ul key={t} className="uses"><li><b>{t}</b>{d}</li></ul>)} />
       <Section>

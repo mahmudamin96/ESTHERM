@@ -18,7 +18,7 @@ export default async function ModePage({ params }: P) {
   const none = (t: string) => <p className="nodata">{t} data for {m.code} is available on request. <Link href="/contact">Contact engineering</Link></p>;
   return (
     <>
-      <Hero img={`/img/hero-${slug}.webp`} title={`${m.name.toUpperCase()}\nFAILURE`} eyebrow={`(Powered by ${m.code})`} sub={m.hero} cta={<Btn href="/contact">Start Validation Program</Btn>} />
+      <Hero video={slug} title={`${m.name.toUpperCase()}\nFAILURE`} eyebrow={`(Powered by ${m.code})`} sub={m.hero} cta={<Btn href="/contact">Start Validation Program</Btn>} />
       <Section><Head title={`${m.code}\nValidation`} sub={m.validation} /><NumGrid cols={2} items={m.cells} /></Section>
       <NumList title={"Real-\nWorld Use"} sub={m.world} pattern="pattern-corner" rows={m.uses.map((u) => (
         <ul key={u[0]} className="uses kv">{["Component", "Environment", "Benefit"].map((l, i) => <li key={l}><b>{l}</b>{u[i]}</li>)}</ul>

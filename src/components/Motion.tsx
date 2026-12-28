@@ -151,9 +151,7 @@ export function Motion() {
     }
     if (items.length) intro.from(items, { y: 28, autoAlpha: 0, duration: 0.9, stagger: 0.1 }, 0.45);
     if (media) {
-      const inner = media.firstElementChild!;
       intro.fromTo(media, { scale: 1.18 }, { scale: 1, duration: 1.9, ease: "expo.out" }, 0);
-      gsap.to(inner, { scale: 1.07, duration: 14, ease: "sine.inOut", yoyo: true, repeat: -1 });
       gsap.to(media, { yPercent: 16, ease: "none", scrollTrigger: { trigger: media.parentElement!, start: "top top", end: "bottom top", scrub: true } });
       gsap.to(".hero-body", { yPercent: -10, opacity: 0.15, ease: "none", scrollTrigger: { trigger: media.parentElement!, start: "center top", end: "bottom top", scrub: true } });
     }

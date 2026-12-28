@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "News & Insights", description: "Arti
 export default function NewsPage() {
   return (
     <>
-      <Hero wide img="/img/hero-news.webp" title={"NEWS &\nINSIGHT"} sub="Discover articles, case studies, and news on the latest trends and insights. These resources highlight real-world applications and success stories, keeping you informed and inspired by diverse perspectives." />
+      <Hero wide video="news" title={"NEWS &\nINSIGHT"} sub="Discover articles, case studies, and news on the latest trends and insights. These resources highlight real-world applications and success stories, keeping you informed and inspired by diverse perspectives." />
       <Section>
         <h2 data-m="lines">Featured Insights</h2>
         <Link href={`/news/${featured.slug}`} className="feat" data-m="up">

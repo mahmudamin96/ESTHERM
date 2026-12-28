@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Career", description: "Join the scie
 export default function Careers() {
   return (
     <>
-      <Hero wide img="/img/hero-career.webp" title="CAREER" sub="We are a team of dedicated scientists and engineers, pioneering advancements in engineered polymer systems through dynamic covalent solutions." />
+      <Hero wide video="career" title="CAREER" sub="We are a team of dedicated scientists and engineers, pioneering advancements in engineered polymer systems through dynamic covalent solutions." />
       <Section tone="cream">
         <div className="state">
           <h2 data-m="lines">A different<br />state of matter.</h2>

@@ -5,7 +5,7 @@ const ticker = ["Vitrimer-Based Chemistry", "Dynamic Bond Exchange", "Zero-Scrap
 export default function Home() {
   return (
     <>
-      <Hero home img="/img/hero-home.webp" title={"WE ENGINEER\nAGAINST FAILURE"}
+      <Hero home video="home" title={"WE ENGINEER\nAGAINST FAILURE"}
         sub="A material revolution that turns failure modes into competitive advantage — through ATSP technology engineered for system reliability testing and risk mitigation engineering in extreme environments."
         cta={<Btn href="/platform">Explore Platform</Btn>} />
       <Capabilities />

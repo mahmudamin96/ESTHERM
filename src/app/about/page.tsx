@@ -30,7 +30,7 @@ const evo: { t: string; l: string[]; sub?: string[]; end?: string }[] = [
 export default function About() {
   return (
     <>
-      <Hero wide img="/img/hero-about.webp" title={"ENGINEERING\nFOUNDATIONS"} sub="From pioneering vitrimer chemistry at the University of Illinois to advancing aerospace, defense, and industrial materials, ATSP Innovations has spent decades redefining what high-performance polymers can achieve." />
+      <Hero wide video="about" title={"ENGINEERING\nFOUNDATIONS"} sub="From pioneering vitrimer chemistry at the University of Illinois to advancing aerospace, defense, and industrial materials, ATSP Innovations has spent decades redefining what high-performance polymers can achieve." />
       <Section>
         <Head wide={690} title="Mission & Story" sub="The foundation of ATSP Innovations began with a bold scientific ambition to redefine the limits of high-temperature polymer materials." />
         <div className="story">

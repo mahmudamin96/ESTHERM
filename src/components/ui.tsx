@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
+import { HeroVideo } from "./HeroVideo";
 import { Svg } from "./Svg";
 import { articles, contacts, failureModes } from "@/lib/site";
 
@@ -48,17 +49,33 @@ export function Head({ title, sub, right, wide, light }: { title: string; sub?: 
   );
 }
 
-export function Hero({ title, sub, eyebrow, cta, img, video, home, wide }: {
-  title: string; sub?: string; eyebrow?: string; cta?: ReactNode; img: string; video?: string; home?: boolean; wide?: boolean;
+/** Figma darkens some hero clips; `at` keeps the subject in view when a phone crops the sides. */
+const heroes: Record<string, { shade?: string; at?: string; small?: boolean }> = {
+  home: { shade: "rgb(12 10 9 / .4)", small: true },
+  platform: { small: true },
+  failure: { at: "86%", small: true },
+  thermal: { at: "88%" },
+  chemical: { at: "82%" },
+  mechanical: { at: "100%" },
+  escure: { at: "60%", small: true },
+  industries: { at: "84%" },
+  career: { shade: "rgb(0 0 0 / .8)", small: true },
+  "career-detail": { shade: "rgb(0 0 0 / .8)", at: "70%", small: true },
+  contact: { at: "100%" },
+  partners: { shade: "rgb(0 0 0 / .6)", small: true },
+  news: { shade: "rgb(0 0 0 / .8)", small: true },
+  process: { shade: "linear-gradient(90deg, rgb(12 10 9 / .949), rgb(12 10 9 / .788) 54%, rgb(12 10 9 / .2))", at: "72%" },
+  about: {},
+};
+export function Hero({ title, sub, eyebrow, cta, video, home, wide }: {
+  title: string; sub?: string; eyebrow?: string; cta?: ReactNode; video: string; home?: boolean; wide?: boolean;
 }) {
+  const h = heroes[video];
   return (
     <section className={`hero ${home ? "hero-home" : ""}`}>
-      <div className="hero-media" data-hero-media>
-        {video ? (
-          <video src={video} poster={img} autoPlay muted loop playsInline />
-        ) : (
-          <Image src={img} alt="" fill priority sizes="100vw" quality={85} />
-        )}
+      <div className="hero-media" data-hero-media style={{ "--at": h.at, "--shade": h.shade } as React.CSSProperties}>
+        <Image src={`/img/hero-${video}.webp`} alt="" fill priority sizes="100vw" quality={85} />
+        <HeroVideo name={video} small={h.small} />
       </div>
       <div className="wrap hero-body">
         <h1 data-hero-title>{nl(title)}</h1>

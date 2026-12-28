@@ -8,7 +8,7 @@ const matrix: [string, number[]][] = [["Aerospace", [1, 1, 1, 1]], ["Automotive"
 export default function Industries() {
   return (
     <>
-      <Hero img="/img/hero-industries.webp" title="INDUSTRIES" sub="ATSP bridges the gap between molecular innovation and industrial performance, serving industries where materials face demanding operational environments and require proven material performance." />
+      <Hero video="industries" title="INDUSTRIES" sub="ATSP bridges the gap between molecular innovation and industrial performance, serving industries where materials face demanding operational environments and require proven material performance." />
       <Section>
         <Head title="Engagement Model" sub="Seven steps from industry to production support through materials engineering." wide={690} />
         <NumGrid cols={2} extra={<Btn href="/applications" tone="red">Explore Application</Btn>} items={[

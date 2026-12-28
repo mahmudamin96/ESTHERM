@@ -49,7 +49,7 @@ const why = [
 export default function Process() {
   return (
     <>
-      <Hero img="/img/hero-process.webp" title={"PERFORMANCE\nTHROUGH\nTHE LIFECYCLE"} sub="Applications Process enhance manufacturing consistency, enable repair and reprocessing, and extend lifecycle performance across all material systems through process optimization." cta={<Btn href="#composite">Explore Application</Btn>} />
+      <Hero video="process" title={"PERFORMANCE\nTHROUGH\nTHE LIFECYCLE"} sub="Applications Process enhance manufacturing consistency, enable repair and reprocessing, and extend lifecycle performance across all material systems through process optimization." cta={<Btn href="#composite">Explore Application</Btn>} />
       <Section tone="cream" className="why-sec">
         <div className="why-top"><h2 data-m="lines">Why Process Matters</h2><p className="sub" data-m="up">Post cure correction of manufacturing defects through dynamic reshaping of the polymer network. Returning material to its intended, accurate geometry or adapted to correct tolerances without scrapping, improving manufacturing efficiency.</p></div>
         <div className="why" data-m="group">{why.map(([t, d], i) => <article key={t}><span className="num">0{i + 1}//</span><h3>{t}</h3><p>{d}</p></article>)}</div>

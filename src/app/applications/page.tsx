@@ -13,7 +13,7 @@ const modes = [
 export default function Applications() {
   return (
     <>
-      <Hero img="/img/hero-failure.webp" title={"PERFORMANCE\nUNDER FAILURE"} sub="Each application is engineered against a specific failure mode—thermal, mechanical, or chemical combining platform capabilities to deliver dependable performance through advanced failure analysis and reliability testing." cta={<Btn href="#framework">Explore Application</Btn>} />
+      <Hero video="failure" title={"PERFORMANCE\nUNDER FAILURE"} sub="Each application is engineered against a specific failure mode—thermal, mechanical, or chemical combining platform capabilities to deliver dependable performance through advanced failure analysis and reliability testing." cta={<Btn href="#framework">Explore Application</Btn>} />
       <Section id="framework">
         <Head title="Failure Mode Framework" sub="Four primary failure mechanisms addressed by material applications and reliability engineering strategies." />
         <div className="grid-num c3 frame" data-m="group">

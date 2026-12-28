@@ -17,7 +17,7 @@ export default async function Job({ params }: P) {
   const j = jobs.find((x) => x.slug === slug)!;
   return (
     <>
-      <Hero img="/img/hero-career-detail.webp" title={j.title.toUpperCase().replace(/ (?=\S+$)/, "\n")} sub="We are a team of dedicated scientists and engineers, pioneering advancements in engineered polymer systems through dynamic covalent solutions." />
+      <Hero video="career-detail" title={j.title.toUpperCase().replace(/ (?=\S+$)/, "\n")} sub="We are a team of dedicated scientists and engineers, pioneering advancements in engineered polymer systems through dynamic covalent solutions." />
       <Section tone="cream" className="jobd">
         <h2 data-m="lines">What we looking for</h2>
         <p className="sub" data-m="up">As a {j.title} at ATSP, you&apos;ll spearhead the development of cutting-edge polymer solutions, translating research into tangible product advancements. Collaborate with industry leaders, tackle complex material challenges, and drive innovation through real-world applications.</p>

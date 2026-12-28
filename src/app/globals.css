@@ -163,7 +163,8 @@ html:not(.no-splash) { overflow: hidden; }
 .hero-home { min-height: 880px; border-bottom: 1px solid var(--cream); }
 .hero-media { position: absolute; inset: 0; will-change: transform; }
 .hero-media img, .hero-media video { width: 100%; height: 100%; object-fit: cover; }
-.hero-home .hero-media::after { content: ""; position: absolute; inset: 0; background: rgb(12 10 9 / .4); }
+.hero-media video { position: absolute; inset: 0; opacity: 0; transition: opacity .6s; } .hero-media video[data-on] { opacity: 1; }
+.hero-media::after { content: ""; position: absolute; inset: 0; background: var(--shade, none); }
 .hero-body { position: relative; padding: 217px 0 80px; }
 h1[data-hero-title]:not(.h2) { font: 600 clamp(46px, 8.334vw, 120px)/1.067 var(--f2); letter-spacing: -.015em; text-shadow: 0 2px 8px rgb(0 0 0 / .18); }
 .hero-sub { max-width: 770px; margin-top: 42px; font: 400 20px/28px var(--f2); }
@@ -501,3 +502,6 @@ aside { position: sticky; top: 104px; } aside { border-top: 1px solid var(--line
   .person-b { flex-direction: column; right: 12px; top: 24px; gap: 8px; } .person-b a { width: 38px; height: 38px; } .people p { font-size: 13px; }
 }
 .nojobs { align-content: center; min-height: 400px; padding: 48px 24px; background: var(--black); } .nojobs .svg { display: grid; place-items: center; width: 80px; height: 80px; margin-bottom: 14px; border: 1px solid var(--line); border-radius: 50%; }
+@media (max-width: 900px) { .hero-media img, .hero-media video { object-position: var(--at, 50%) 50%; } }
+/* Phones stack the text over the clip, so bright footage needs a fade behind it */
+@media (max-width: 900px) { .hero-media::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(rgb(12 10 9 / 0) 15%, rgb(12 10 9 / .62) 50%, rgb(12 10 9 / .82)); } }

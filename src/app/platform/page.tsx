@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Platform Technology", description: "
 export default function Platform() {
   return (
     <>
-      <Hero img="/img/hero-platform.webp" title={"PLATFORM\nTECHNOLOGY"} sub="Vitrimer-based polymer platform utilizing dynamic covalent chemistry. Capabilities others cannot offer. Performance others cannot match through advanced polymer materials and high performance polymers." />
+      <Hero video="platform" title={"PLATFORM\nTECHNOLOGY"} sub="Vitrimer-based polymer platform utilizing dynamic covalent chemistry. Capabilities others cannot offer. Performance others cannot match through advanced polymer materials and high performance polymers." />
       <Section tone="cream" id="technology">
         <div className="dcc">
           <div>

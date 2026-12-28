@@ -14,7 +14,7 @@ const people = [
 export default function Contact() {
   return (
     <>
-      <Hero wide img="/img/hero-contact.webp" title="CONTACT US" sub="We are a team of dedicated scientists and engineers, pioneering advancements in engineered polymer systems through dynamic covalent solutions." />
+      <Hero wide video="contact" title="CONTACT US" sub="We are a team of dedicated scientists and engineers, pioneering advancements in engineered polymer systems through dynamic covalent solutions." />
       <Section id="message">
         <div className="contact">
           <div><h2 data-m="lines">Send Us a Message</h2><p className="sub" data-m="up">Choose the type of inquiry and tell us about what you need</p><ContactForm arrow={<Svg name="arrow-cream" />} /></div>
