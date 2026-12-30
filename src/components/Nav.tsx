@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { gsap, reduced } from "@/lib/gsap";
+import { Glass } from "./Glass";
 
 type Menu = "app" | "about";
 const menus = {
@@ -75,7 +76,8 @@ export function Nav({ logo, arrow, patterns }: { logo: ReactNode; arrow: ReactNo
   });
 
   return (
-    <header ref={root} className={`nav ${mobile ? "filled" : state}`}>
+    <header ref={root} className={`nav ${mobile ? "filled menu-open" : state}`}>
+      <Glass />
       <div className="wrap nav-row">
         <Link href="/" className="nav-logo" aria-label="Estherm home">{logo}</Link>
         <nav aria-label="Main" className="nav-links">

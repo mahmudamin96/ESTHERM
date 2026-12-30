@@ -110,9 +110,16 @@ html:not(.no-splash) { overflow: hidden; }
 
 /* ---------- Navigation ---------- */
 .nav { position: fixed; inset: 0 0 auto; z-index: 100; border-bottom: 1px solid var(--cream); transition: transform .5s var(--ease), background .35s, border-color .35s; }
-.nav.filled { background: var(--black); border-color: var(--line-2); }
-.nav.hidden { transform: translateY(-101%); border-color: var(--line-2); }
-.nav.hidden:focus-within { transform: none; background: var(--black); }
+.nav.filled { border-color: rgb(255 255 255 / .2); }
+/* Glass: the darker tint after scrolling keeps the links readable over light sections */
+.glass { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: rgb(12 10 9 / .1); backdrop-filter: blur(6px) saturate(1.7); box-shadow: inset 0 1px 0 rgb(255 255 255 / .22), inset 0 -10px 16px -12px rgb(255 255 255 / .28); transition: background .35s; }
+.glass[data-lens] { backdrop-filter: blur(4px) url(#nav-lens) saturate(1.7); }
+.glass::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(255 255 255 / .1), rgb(255 255 255 / .02) 45%, rgb(255 255 255 / .07)); }
+.nav:not(.top) .glass { background: rgb(12 10 9 / .72); }
+.nav.menu-open .glass { background: var(--black); }
+@media (prefers-reduced-transparency: reduce) { .nav .glass { background: var(--black); backdrop-filter: none; } }
+.nav.hidden { transform: translateY(-101%); }
+.nav.hidden:focus-within { transform: none; }
 .nav-row { display: flex; align-items: center; justify-content: space-between; height: 80px; }
 .nav-logo { display: block; }
 .nav-links { display: flex; gap: 32px; font-size: 14px; line-height: 18px; }
